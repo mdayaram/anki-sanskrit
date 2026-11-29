@@ -456,11 +456,11 @@
           "stem_iast": "sukha",
           "gender": "n",
           "number": "singular",
-          "case": "nominative",
+          "case": "accusative",
           "use": "1e",
-          "why": "The neuter singular of सुख “happiness” used as an adverb, “happily”.",
+          "why": "How the action is done: the accusative neuter singular of an adjective or noun used as an adverb (“happily”). Your handout files this under the nominative; the two forms are identical, and the grammars call it accusative.",
           "agrees_with": null,
-          "reference": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         }
       ]
@@ -1320,11 +1320,11 @@
           "stem_iast": "sukha",
           "gender": "n",
           "number": "singular",
-          "case": "nominative",
+          "case": "accusative",
           "use": "1e",
-          "why": "Neuter singular used as an adverb.",
+          "why": "How the action is done: the accusative neuter singular of an adjective or noun used as an adverb (“happily”). Your handout files this under the nominative; the two forms are identical, and the grammars call it accusative.",
           "agrees_with": null,
-          "reference": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         },
         {
@@ -1547,7 +1547,7 @@
           "number": "plural",
           "case": "locative",
           "use": "7a",
-          "why": "“Among” is one of the locative’s place senses.",
+          "why": "The group one is singled out from (“among them”) may be locative or genitive (Pāṇini 2.3.41, यतश्च निर्धारणम्); compare सर्वासां नारीणां श्रेष्ठा “the best of all women”, which uses the genitive.",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
@@ -2024,6 +2024,21 @@
           "why": "Names the same people as “we” (apposition).",
           "agrees_with": "वयं",
           "reference": null,
+          "alternatives": []
+        },
+        {
+          "english": "sorely",
+          "devanagari": "अत्यन्तं",
+          "iast": "atyantaṃ",
+          "stem_devanagari": "अत्यन्त",
+          "stem_iast": "atyanta",
+          "gender": "n",
+          "number": "singular",
+          "case": "accusative",
+          "use": "1e",
+          "why": "How much they are tormented: अत्यन्त “excessive” in the accusative neuter singular, used as an adverb (“sorely”). Your handout files this under the nominative; the forms are identical, and the grammars call it accusative.",
+          "agrees_with": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         },
         {
@@ -2849,7 +2864,7 @@
           "number": "plural",
           "case": "genitive",
           "use": null,
-          "why": "The group a superlative picks from (“best of”) goes in the genitive: the partitive genitive. The handout lists only possession and the like.",
+          "why": "The group a superlative picks from (“best of”) goes in the genitive: the partitive genitive. The locative is also allowed (तेषु ज्येष्ठः “the eldest among them”). The handout lists only possession and the like.",
           "agrees_with": null,
           "reference": "Whitney §296a",
           "alternatives": []
@@ -4217,7 +4232,7 @@
           "number": "singular",
           "case": "instrumental",
           "use": "3g",
-          "why": "An instrumental used as an adverb: “with ease, easily”. (सुखम् would be the nominative-adverb way to say it.)",
+          "why": "An instrumental used as an adverb: “with ease, easily”. (सुखम्, the accusative neuter, is the other common way to say it.)",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
@@ -4296,6 +4311,21 @@
           "case": "nominative",
           "use": "1a",
           "why": "Subject of वदति “says”.",
+          "agrees_with": null,
+          "reference": null,
+          "alternatives": []
+        },
+        {
+          "english": "What (use)",
+          "devanagari": "किं",
+          "iast": "kiṃ",
+          "stem_devanagari": "किम्",
+          "stem_iast": "kim",
+          "gender": "n",
+          "number": "singular",
+          "case": "nominative",
+          "use": "1a",
+          "why": "The pronoun “what” is the subject of an understood “is”: “what [is there] with the kingdom?”",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
