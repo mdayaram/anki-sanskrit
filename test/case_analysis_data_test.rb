@@ -31,6 +31,22 @@ class CaseAnalysisDataTest < Minitest::Test
     assert_equal "nGd", CaseAnalysis.label("n", "genitive", "dual")
   end
 
+  # Handout uses whose case the grammars assign differently. The handout files a
+  # neuter adverb (सुखम् "happily") under the nominative, 1e; Whitney §§276d, 1111
+  # and the rule क्रियाविशेषणानां कर्मत्वं क्लीबत्वं च make it the accusative neuter
+  # singular. The two forms are identical, so the deck labels it accusative.
+  REFILED_USES = { "1e" => "accusative" }.freeze
+
+  def handout_case(use) = REFILED_USES.fetch(use) { uses.fetch(use) }
+
+  def test_adverbial_neuters_are_accusative
+    adverbs = words.select { |_, w| w["use"] == "1e" }
+    refute_empty adverbs
+    adverbs.each do |s, w|
+      assert_equal %w[accusative n singular], [w["case"], w["gender"], w["number"]], "#{s['id']} / #{w['devanagari']}"
+    end
+  end
+
   def test_records_have_every_field
     refute_empty sentences
     sentences.each do |s|
@@ -40,6 +56,15 @@ class CaseAnalysisDataTest < Minitest::Test
     words.each do |s, w|
       WORD_FIELDS.each { |f| refute_empty w[f].to_s, "#{s['id']} / #{w['devanagari']} missing #{f}" }
       %w[use agrees_with reference alternatives].each { |f| assert w.key?(f), "#{s['id']} / #{w['devanagari']} missing #{f}" }
+    end
+  end
+
+  def test_notes_are_a_list_of_text
+    sentences.each do |s|
+      next unless s.key?("notes")
+
+      assert_kind_of Array, s["notes"], s["id"]
+      s["notes"].each { |n| refute_empty n.to_s, s["id"] }
     end
   end
 
@@ -54,11 +79,11 @@ class CaseAnalysisDataTest < Minitest::Test
       assert_includes case_ids, w["case"], where
       assert_includes GENDERS, w["gender"], where
       assert_includes NUMBERS, w["number"], where
-      assert_equal w["case"], uses.fetch(w["use"]), "#{where}: use #{w['use']} is not a #{w['case']} use" if w["use"]
+      assert_equal w["case"], handout_case(w["use"]), "#{where}: use #{w['use']} is not a #{w['case']} use" if w["use"]
       w["alternatives"].each do |alt|
         assert_includes case_ids, alt["case"], where
         refute_empty alt["why"].to_s, where
-        assert_equal alt["case"], uses.fetch(alt["use"]), "#{where}: alternative use #{alt['use']}" if alt["use"]
+        assert_equal alt["case"], handout_case(alt["use"]), "#{where}: alternative use #{alt['use']}" if alt["use"]
       end
     end
   end
@@ -139,7 +164,7 @@ class CaseAnalysisDataTest < Minitest::Test
 
   def test_text_hygiene
     sentences.each do |s|
-      texts = [s["english"]] + s["words"].flat_map { |w| [w["english"], w["why"], w["reference"]] + w["alternatives"].map { |a| a["why"] } }
+      texts = [s["english"]] + s.fetch("notes", []) + s["words"].flat_map { |w| [w["english"], w["why"], w["reference"]] + w["alternatives"].map { |a| a["why"] } }
       texts.compact.each do |t|
         refute_match(/["\t<>]/, t, "#{s['id']}: ASCII quote, tab or markup in #{t.inspect}")
       end

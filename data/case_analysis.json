@@ -3,7 +3,7 @@
     {
       "id": "laksmana-rama-padbhyam-vanam",
       "source": "composed",
-      "english": "O Lakṣmaṇa! Rāma goes on foot from Ayodhyā to the forest with Sītā to keep the promise of his father.",
+      "english": "O Lakṣmaṇa! Rāma goes on foot from Ayodhyā to the forest with Sītā to keep the promise of the father.",
       "devanagari": "हे लक्ष्मण रामः पितुः प्रतिज्ञां पालयितुं सीतया सह पद्भ्याम् अयोध्यायाः वनं गच्छति",
       "iast": "he lakṣmaṇa rāmaḥ pituḥ pratijñāṃ pālayituṃ sītayā saha padbhyām ayodhyāyāḥ vanaṃ gacchati",
       "words": [
@@ -456,11 +456,11 @@
           "stem_iast": "sukha",
           "gender": "n",
           "number": "singular",
-          "case": "nominative",
+          "case": "accusative",
           "use": "1e",
-          "why": "The neuter singular of सुख “happiness” used as an adverb, “happily”.",
+          "why": "How the action is done: the accusative neuter singular of an adjective or noun used as an adverb (“happily”). Your handout files this under the nominative; the two forms are identical, and the grammars call it accusative.",
           "agrees_with": null,
-          "reference": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         }
       ]
@@ -709,12 +709,15 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb हन्ति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
       "id": "g4-hatam-putram-pasyati",
       "source": "Goldman reading, Lesson 4",
-      "english": "The Brahmin comes and sees his slain son.",
+      "english": "The Brahmin comes and sees the slain son.",
       "devanagari": "ब्राह्मणः आगच्छति हतं पुत्रं पश्यति च",
       "iast": "brāhmaṇaḥ āgacchati hataṃ putraṃ paśyati ca",
       "words": [
@@ -837,7 +840,7 @@
     {
       "id": "g4-putrena-vina",
       "source": "Goldman reading, Lesson 4",
-      "english": "Without my son I do not live.",
+      "english": "Without the son I do not live.",
       "devanagari": "पुत्रेण विना न जीवामि",
       "iast": "putreṇa vinā na jīvāmi",
       "words": [
@@ -856,6 +859,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“I” has no word of its own: it is carried by the ending of the verb जीवामि (-मि, “I”), so there is no row for it."
       ]
     },
     {
@@ -916,6 +922,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb गच्छति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
@@ -1060,6 +1069,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“I” has no word of its own: it is carried by the ending of the verb भजे (-ए, “I”), so there is no row for it."
       ]
     },
     {
@@ -1288,12 +1300,15 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb विस्मरति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
       "id": "g5-ayodhyayam-bharyabhih-saha",
       "source": "Goldman reading, Lesson 5",
-      "english": "He lives happily in Ayodhyā with his wives and rules the kingdom.",
+      "english": "He lives happily in Ayodhyā with the wives and rules the kingdom.",
       "devanagari": "अयोध्यायां भार्याभिः सह सुखं वसति राज्यं करोति च",
       "iast": "ayodhyāyāṃ bhāryābhiḥ saha sukhaṃ vasati rājyaṃ karoti ca",
       "words": [
@@ -1305,11 +1320,11 @@
           "stem_iast": "sukha",
           "gender": "n",
           "number": "singular",
-          "case": "nominative",
+          "case": "accusative",
           "use": "1e",
-          "why": "Neuter singular used as an adverb.",
+          "why": "How the action is done: the accusative neuter singular of an adjective or noun used as an adverb (“happily”). Your handout files this under the nominative; the two forms are identical, and the grammars call it accusative.",
           "agrees_with": null,
-          "reference": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         },
         {
@@ -1357,6 +1372,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“He” has no word of its own: it is carried by the ending of the verb वसति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
@@ -1529,7 +1547,7 @@
           "number": "plural",
           "case": "locative",
           "use": "7a",
-          "why": "“Among” is one of the locative’s place senses.",
+          "why": "The group one is singled out from (“among them”) may be locative or genitive (Pāṇini 2.3.41, यतश्च निर्धारणम्); compare सर्वासां नारीणां श्रेष्ठा “the best of all women”, which uses the genitive.",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
@@ -1653,7 +1671,7 @@
     {
       "id": "g6-jyestham-putram-ramam",
       "source": "Goldman reading, Lesson 6",
-      "english": "Whenever Daśaratha sees his eldest son Rāma, he feels supreme joy.",
+      "english": "Whenever Daśaratha sees the eldest son Rāma, he feels supreme joy.",
       "devanagari": "यदा यदा दशरथः ज्येष्ठं पुत्रं रामं पश्यति तदा तदा परमम् आनन्दम् अनुभवति",
       "iast": "yadā yadā daśarathaḥ jyeṣṭhaṃ putraṃ rāmaṃ paśyati tadā tadā paramam ānandam anubhavati",
       "words": [
@@ -1747,12 +1765,15 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb अनुभवति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
       "id": "g6-matya-yutah",
       "source": "Goldman reading, Lesson 6",
-      "english": "Rāma, for his part, is endowed with intelligence.",
+      "english": "Rāma too is endowed with intelligence.",
       "devanagari": "रामः अपि मत्या युतः",
       "iast": "rāmaḥ api matyā yutaḥ",
       "words": [
@@ -1963,6 +1984,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb वदति (-ति, “he/she/it”), so there is no row for it."
       ]
     },
     {
@@ -2000,6 +2024,21 @@
           "why": "Names the same people as “we” (apposition).",
           "agrees_with": "वयं",
           "reference": null,
+          "alternatives": []
+        },
+        {
+          "english": "sorely",
+          "devanagari": "अत्यन्तं",
+          "iast": "atyantaṃ",
+          "stem_devanagari": "अत्यन्त",
+          "stem_iast": "atyanta",
+          "gender": "n",
+          "number": "singular",
+          "case": "accusative",
+          "use": "1e",
+          "why": "How much they are tormented: अत्यन्त “excessive” in the accusative neuter singular, used as an adverb (“sorely”). Your handout files this under the nominative; the forms are identical, and the grammars call it accusative.",
+          "agrees_with": null,
+          "reference": "Whitney §§276d, 1111",
           "alternatives": []
         },
         {
@@ -2484,7 +2523,7 @@
     {
       "id": "g7-balakah-api-sah-virah",
       "source": "Goldman reading, Lesson 7",
-      "english": "Though only a boy, that hero kills many rākṣasas with his arrows.",
+      "english": "Though only a boy, that hero kills many rākṣasas with arrows.",
       "devanagari": "बालकः अपि सः वीरः बहून् राक्षसान् इषुभिः हन्ति",
       "iast": "bālakaḥ api saḥ vīraḥ bahūn rākṣasān iṣubhiḥ hanti",
       "words": [
@@ -2825,7 +2864,7 @@
           "number": "plural",
           "case": "genitive",
           "use": null,
-          "why": "The group a superlative picks from (“best of”) goes in the genitive: the partitive genitive. The handout lists only possession and the like.",
+          "why": "The group a superlative picks from (“best of”) goes in the genitive: the partitive genitive. The locative is also allowed (तेषु ज्येष्ठः “the eldest among them”). The handout lists only possession and the like.",
           "agrees_with": null,
           "reference": "Whitney §296a",
           "alternatives": []
@@ -2914,6 +2953,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“I” has no word of its own: it is carried by the ending of the verb करोमि (-मि, “I”), so there is no row for it."
       ]
     },
     {
@@ -2968,6 +3010,9 @@
           "reference": null,
           "alternatives": []
         }
+      ],
+      "notes": [
+        "“he” has no word of its own: it is carried by the ending of the verb अन्वरज्यत (-त, “he/she/it”), so there is no row for it."
       ]
     },
     {
@@ -4005,7 +4050,7 @@
     {
       "id": "g10-rajyam-maya-kriyate",
       "source": "Goldman reading, Lesson 10",
-      "english": "If the kingdom is ruled by me, then my dear father goes to the forest.",
+      "english": "If the kingdom is ruled by me, then the dear father goes to the forest.",
       "devanagari": "यदि राज्यं मया क्रियते तर्हि प्रियः पिता वनं गच्छति",
       "iast": "yadi rājyaṃ mayā kriyate tarhi priyaḥ pitā vanaṃ gacchati",
       "words": [
@@ -4187,7 +4232,7 @@
           "number": "singular",
           "case": "instrumental",
           "use": "3g",
-          "why": "An instrumental used as an adverb: “with ease, easily”. (सुखम् would be the nominative-adverb way to say it.)",
+          "why": "An instrumental used as an adverb: “with ease, easily”. (सुखम्, the accusative neuter, is the other common way to say it.)",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
@@ -4266,6 +4311,21 @@
           "case": "nominative",
           "use": "1a",
           "why": "Subject of वदति “says”.",
+          "agrees_with": null,
+          "reference": null,
+          "alternatives": []
+        },
+        {
+          "english": "What (use)",
+          "devanagari": "किं",
+          "iast": "kiṃ",
+          "stem_devanagari": "किम्",
+          "stem_iast": "kim",
+          "gender": "n",
+          "number": "singular",
+          "case": "nominative",
+          "use": "1a",
+          "why": "The pronoun “what” is the subject of an understood “is”: “what [is there] with the kingdom?”",
           "agrees_with": null,
           "reference": null,
           "alternatives": []
@@ -4521,7 +4581,7 @@
     {
       "id": "c-hanumatah-anguliyakam",
       "source": "composed",
-      "english": "Rāma gives his ring to Hanumān.",
+      "english": "Rāma gives the ring to Hanumān.",
       "devanagari": "रामः हनुमतः अङ्गुलीयकं ददाति",
       "iast": "rāmaḥ hanumataḥ aṅgulīyakaṃ dadāti",
       "words": [

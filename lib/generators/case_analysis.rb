@@ -11,7 +11,8 @@ module Generators
   #          part of the exercise)
   #   Back:  the Sanskrit sentence (sandhi broken) and a table with one row per
   #          declined word, in English order: English · form · class label
-  #          (mAp) · the reason, plus any defensible alternative analysis
+  #          (mAp) · the reason, plus any defensible alternative analysis, then
+  #          notes on English words with no Sanskrit word of their own
   #
   # Handout use numbers (2c, 1d …) are deliberately not shown — the learner won't
   # have the handout open, so the reason carries the teaching; the data keeps
@@ -30,7 +31,8 @@ module Generators
     def card(sentence)
       front = "<center><big><big>#{sentence['english']}</big></big><br><br><small>Case of each word, and why?</small></center>"
       back  = "<center><big><big>#{sentence['devanagari']}</big></big><br>#{sentence['iast']}</center><br>" \
-              "<table>#{sentence['words'].map { |w| row(w) }.join}</table>"
+              "<table border=\"1\" rules=\"all\" cellpadding=\"6\">#{sentence['words'].map { |w| row(w) }.join}</table>" \
+              "#{notes(sentence)}"
       ["case_analysis:#{sentence['id']}", front, back]
     end
 
@@ -44,7 +46,16 @@ module Generators
         reason << "<br>or <b>#{label(word, alt['case'])}</b> — #{alt['why']}"
       end
       "<tr><td>#{word['english']}</td><td>#{word['devanagari']}</td>" \
-        "<td><b>#{label(word, word['case'])}</b></td><td>#{reason}</td></tr>"
+        "<td><b>#{label(word, word['case'])}</b></td><td align=\"left\">#{reason}</td></tr>"
+    end
+
+    # English words with no Sanskrit word of their own (a pronoun carried by the
+    # verb ending), explained under the table so their missing rows aren't a puzzle.
+    def notes(sentence)
+      list = sentence.fetch("notes", [])
+      return "" if list.empty?
+
+      "<br><small>#{list.join('<br>')}</small>"
     end
 
     def label(word, kase) = ::CaseAnalysis.label(word["gender"], kase, word["number"])
