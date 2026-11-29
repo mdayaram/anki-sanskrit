@@ -43,6 +43,15 @@ class CaseAnalysisDataTest < Minitest::Test
     end
   end
 
+  def test_notes_are_a_list_of_text
+    sentences.each do |s|
+      next unless s.key?("notes")
+
+      assert_kind_of Array, s["notes"], s["id"]
+      s["notes"].each { |n| refute_empty n.to_s, s["id"] }
+    end
+  end
+
   def test_ids_unique
     ids = sentences.map { |s| s["id"] }
     assert_equal ids.size, ids.uniq.size, "duplicate ids: #{ids.tally.select { |_, n| n > 1 }.keys}"
@@ -139,7 +148,7 @@ class CaseAnalysisDataTest < Minitest::Test
 
   def test_text_hygiene
     sentences.each do |s|
-      texts = [s["english"]] + s["words"].flat_map { |w| [w["english"], w["why"], w["reference"]] + w["alternatives"].map { |a| a["why"] } }
+      texts = [s["english"]] + s.fetch("notes", []) + s["words"].flat_map { |w| [w["english"], w["why"], w["reference"]] + w["alternatives"].map { |a| a["why"] } }
       texts.compact.each do |t|
         refute_match(/["\t<>]/, t, "#{s['id']}: ASCII quote, tab or markup in #{t.inspect}")
       end

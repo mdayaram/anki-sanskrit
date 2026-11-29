@@ -59,6 +59,19 @@ class CaseAnalysisTest < Minitest::Test
     assert_includes back, "(beyond the handout) How long the action lasts."
   end
 
+  def test_table_has_borders_and_left_aligned_reasons
+    _, _, _, back = cards.first
+    assert_includes back, %(<table border="1" rules="all" cellpadding="6">)
+    sentences.first["words"].each { |w| assert_includes back, %(<td align="left">#{w['why']}) }
+    refute_includes back, "style="
+  end
+
+  def test_notes_follow_the_table
+    s, _, _, back = cards.find { |c, *| c["id"] == "g4-putrena-vina" }
+    refute_empty s["notes"]
+    s["notes"].each { |n| assert_operator back.index(n), :>, back.index("</table>") }
+  end
+
   private
 
   def label(w) = CaseAnalysis.label(w["gender"], w["case"], w["number"])
