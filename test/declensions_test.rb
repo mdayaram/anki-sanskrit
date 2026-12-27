@@ -50,6 +50,16 @@ class DeclensionsTest < Minitest::Test
     end
   end
 
+  def test_gender_and_meaning_are_on_the_back
+    cards.each do |entry, (_k, front, back)|
+      noun = entry["noun"]
+      gender = Declensions::GENDERS.fetch(noun["gender"])
+      gender_and_meaning = "#{gender} · #{noun['meaning']}"
+      refute_includes front, gender_and_meaning
+      assert_includes back, gender_and_meaning
+    end
+  end
+
   def test_noun_cards_explain_sandhi_and_name_identical_forms
     by_key = cards.to_h { |_e, (k, f, b)| [k, [f, b]] }
     _f, back = by_key.fetch("t_noun:marut:instrumental:plural")
