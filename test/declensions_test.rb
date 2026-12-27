@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require "minitest/autorun"
-require_relative "../lib/generators/t_nouns"
+require_relative "../lib/generators/a_nouns"
 
 # Rendering checks on the noun-paradigm decks. The card DATA is validated by
 # test/declensions_data_test.rb.
@@ -73,5 +73,55 @@ class DeclensionsTest < Minitest::Test
 
   def test_no_inline_styles
     cards.each { |_e, (_k, f, b)| refute_match(/style=/, f + b) }
+  end
+end
+
+class ANounDeclensionsTest < Minitest::Test
+  def data = @data ||= Declensions.load
+  def gen = @gen ||= Generators::ANouns.new([], {})
+  def cards = @cards ||= gen.build.map { |e| [e, gen.card(e)] }
+  def by_key = @by_key ||= cards.to_h { |_e, (k, f, b)| [k, [f, b]] }
+
+  def test_paradigm_is_the_fourth_declensions_subdeck
+    assert_equal "#{Anki::DECLENSIONS_PARENT}::4. अ-Ending Nouns", gen.deck
+    refute Generators::ANouns.requires_letters?
+  end
+
+  def test_96_unique_cards_in_eight_case_subdecks
+    assert_equal 96, cards.size
+    assert_equal 96, by_key.size
+    assert by_key.keys.all? { |k| k.start_with?("a_noun:") }
+    expected = Declensions::CASES.each_with_index.map do |kase, i|
+      "#{gen.deck}::#{i + 1}. #{Declensions.case_names.fetch(kase)['english']}"
+    end
+    assert_equal expected.to_h { |d| [d, 12] }, cards.map { |_e, row| row[3] }.tally
+  end
+
+  def test_front_asks_and_back_answers
+    cards.each do |entry, (_k, front, back)|
+      noun = entry["noun"]
+      form = entry["form"]
+      assert_includes front, noun["devanagari"]
+      assert_includes front, Declensions.cell_label(form["case"], form["number"])
+      refute_includes front, form["devanagari"] unless form["devanagari"] == noun["devanagari"]
+      assert_includes back, "<b>#{form['devanagari']}</b>"
+      assert_includes back, form["iast"]
+      assert_includes back, "#{Declensions::GENDERS.fetch(noun['gender'])} · #{noun['meaning']}"
+      form["notes"].each { |tag| assert_includes back, data["a_stem_notes"].fetch(tag) }
+      refute_match(/style=/, front + back)
+    end
+  end
+
+  def test_departures_natva_and_shared_forms_are_shown
+    _f, back = by_key.fetch("a_noun:rāma:instrumental:singular")
+    assert_includes back, "राम + आ → रामेण"
+    assert_includes back, data["a_stem_notes"]["ina"]
+    assert_includes back, data["a_stem_notes"]["natva"]
+
+    _f, back = by_key.fetch("a_noun:deva:instrumental:singular")
+    assert_includes back, data["a_stem_notes"]["dental_n"]
+
+    _f, back = by_key.fetch("a_noun:phala:nominative:dual")
+    assert_includes back, "accusative dual, locative singular, vocative dual"
   end
 end
