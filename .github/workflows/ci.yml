@@ -13,5 +13,12 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install Vidyut test dependency
+        run: python -m pip install -r requirements-test.txt
       - name: Run tests
         run: for f in test/*_test.rb; do ruby "$f" || exit 1; done
+      - name: Check declensions with Vidyut
+        run: python test/vidyut_declensions_check.py
