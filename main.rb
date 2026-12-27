@@ -40,6 +40,7 @@ require_relative "lib/generators/numbers"
 require_relative "lib/generators/case_names"
 require_relative "lib/generators/case_analysis"
 require_relative "lib/generators/t_nouns"
+require_relative "lib/generators/a_nouns"
 
 # Registry of every category, in run order. Each maps to a --<key> flag.
 GENERATORS = [
@@ -61,7 +62,8 @@ GENERATORS = [
   Generators::Numbers,
   Generators::CaseNames,
   Generators::CaseAnalysis,
-  Generators::TNouns
+  Generators::TNouns,
+  Generators::ANouns
 ].freeze
 
 selected = []

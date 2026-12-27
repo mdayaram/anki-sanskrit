@@ -1097,5 +1097,966 @@
         }
       ]
     }
+  ],
+  "a_stem_notes": {
+    "au": "अ + औ → औ (vṛddhi sandhi).",
+    "long_plural": "अ + अ → आ (dīrgha sandhi).",
+    "am": "No long आ here: the stem simply takes म्, with its own अ unchanged.",
+    "an": "Departs from the basic अः: the stem’s अ is lengthened and न् follows.",
+    "final_n": "No ṇatva despite the र्: a word-final न् stays dental.",
+    "ina": "Departs from the basic आ: the ending is इन, and अ + इ → ए.",
+    "long_bhyam": "The stem’s अ is lengthened to आ before भ्याम्.",
+    "ais": "Departs from the basic भिः: the ending is ऐः.",
+    "aya": "Departs from the basic ए: the form ends in आय.",
+    "e_bhyah": "The stem’s अ becomes ए before भ्यः.",
+    "at": "Departs from the basic अः: the form ends in आत्.",
+    "sya": "Departs from the basic अः: the ending is स्य.",
+    "yoh": "A य् comes between the stem’s अ and ओः.",
+    "anam": "Departs from the basic आम् alone: the stem’s अ is lengthened and न् inserted before आम्.",
+    "loc_e": "अ + इ → ए (guṇa sandhi).",
+    "esu": "The stem’s अ becomes ए before सु, and after ए the स् becomes ष् (ṣatva).",
+    "bare_stem": "The vocative singular is the bare stem.",
+    "neuter_m": "Neuter अ-stems add म् in the nominative and accusative singular, where the basic neuter has no ending.",
+    "neuter_dual": "अ + ई → ए (guṇa sandhi).",
+    "neuter_plural": "The stem’s अ is lengthened and न् inserted before the neuter ending इ.",
+    "natva": "Ṇatva: the र् turns the later न् into ण्. Only vowels and म् stand between them, and these do not block it.",
+    "dental_n": "The न् stays dental: the stem has no र्, ऋ or ष् to cause ṇatva."
+  },
+  "a_stem_nouns": [
+    {
+      "iast": "rāma",
+      "devanagari": "राम",
+      "gender": "m",
+      "meaning": "Rāma",
+      "source": "Arsha Bodha रामः/फलम् handout",
+      "checked_against": [
+        "Arsha Bodha रामः/फलम् handout",
+        "Wiktionary Sanskrit declension table (en.wiktionary.org)",
+        "vidyut 0.4.0, Pāṇinian derivation of each cell (github.com/ambuda-org/vidyut)",
+        "Whitney, Sanskrit Grammar §§326–331 (model a-stems)",
+        "learnsanskrit.org, -a stems guide"
+      ],
+      "forms": [
+        {
+          "case": "nominative",
+          "number": "singular",
+          "devanagari": "रामः",
+          "iast": "rāmaḥ",
+          "notes": [
+
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "dual",
+          "devanagari": "रामौ",
+          "iast": "rāmau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "plural",
+          "devanagari": "रामाः",
+          "iast": "rāmāḥ",
+          "notes": [
+            "long_plural"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "singular",
+          "devanagari": "रामम्",
+          "iast": "rāmam",
+          "notes": [
+            "am"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "dual",
+          "devanagari": "रामौ",
+          "iast": "rāmau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "plural",
+          "devanagari": "रामान्",
+          "iast": "rāmān",
+          "notes": [
+            "an",
+            "final_n"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "singular",
+          "devanagari": "रामेण",
+          "iast": "rāmeṇa",
+          "notes": [
+            "ina",
+            "natva"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "dual",
+          "devanagari": "रामाभ्याम्",
+          "iast": "rāmābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "plural",
+          "devanagari": "रामैः",
+          "iast": "rāmaiḥ",
+          "notes": [
+            "ais"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "singular",
+          "devanagari": "रामाय",
+          "iast": "rāmāya",
+          "notes": [
+            "aya"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "dual",
+          "devanagari": "रामाभ्याम्",
+          "iast": "rāmābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "plural",
+          "devanagari": "रामेभ्यः",
+          "iast": "rāmebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "singular",
+          "devanagari": "रामात्",
+          "iast": "rāmāt",
+          "notes": [
+            "at"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "dual",
+          "devanagari": "रामाभ्याम्",
+          "iast": "rāmābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "plural",
+          "devanagari": "रामेभ्यः",
+          "iast": "rāmebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "singular",
+          "devanagari": "रामस्य",
+          "iast": "rāmasya",
+          "notes": [
+            "sya"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "dual",
+          "devanagari": "रामयोः",
+          "iast": "rāmayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "plural",
+          "devanagari": "रामाणाम्",
+          "iast": "rāmāṇām",
+          "notes": [
+            "anam",
+            "natva"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "singular",
+          "devanagari": "रामे",
+          "iast": "rāme",
+          "notes": [
+            "loc_e"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "dual",
+          "devanagari": "रामयोः",
+          "iast": "rāmayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "plural",
+          "devanagari": "रामेषु",
+          "iast": "rāmeṣu",
+          "notes": [
+            "esu"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "singular",
+          "devanagari": "राम",
+          "iast": "rāma",
+          "notes": [
+            "bare_stem"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "dual",
+          "devanagari": "रामौ",
+          "iast": "rāmau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "plural",
+          "devanagari": "रामाः",
+          "iast": "rāmāḥ",
+          "notes": [
+            "long_plural"
+          ]
+        }
+      ]
+    },
+    {
+      "iast": "deva",
+      "devanagari": "देव",
+      "gender": "m",
+      "meaning": "god",
+      "source": "video homework",
+      "checked_against": [
+        "Wiktionary Sanskrit declension table (en.wiktionary.org)",
+        "vidyut 0.4.0, Pāṇinian derivation of each cell (github.com/ambuda-org/vidyut)",
+        "Whitney, Sanskrit Grammar §330 (prints देव’s paradigm)",
+        "learnsanskrit.org, -a stems guide"
+      ],
+      "forms": [
+        {
+          "case": "nominative",
+          "number": "singular",
+          "devanagari": "देवः",
+          "iast": "devaḥ",
+          "notes": [
+
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "dual",
+          "devanagari": "देवौ",
+          "iast": "devau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "plural",
+          "devanagari": "देवाः",
+          "iast": "devāḥ",
+          "notes": [
+            "long_plural"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "singular",
+          "devanagari": "देवम्",
+          "iast": "devam",
+          "notes": [
+            "am"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "dual",
+          "devanagari": "देवौ",
+          "iast": "devau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "plural",
+          "devanagari": "देवान्",
+          "iast": "devān",
+          "notes": [
+            "an"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "singular",
+          "devanagari": "देवेन",
+          "iast": "devena",
+          "notes": [
+            "ina",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "dual",
+          "devanagari": "देवाभ्याम्",
+          "iast": "devābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "plural",
+          "devanagari": "देवैः",
+          "iast": "devaiḥ",
+          "notes": [
+            "ais"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "singular",
+          "devanagari": "देवाय",
+          "iast": "devāya",
+          "notes": [
+            "aya"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "dual",
+          "devanagari": "देवाभ्याम्",
+          "iast": "devābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "plural",
+          "devanagari": "देवेभ्यः",
+          "iast": "devebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "singular",
+          "devanagari": "देवात्",
+          "iast": "devāt",
+          "notes": [
+            "at"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "dual",
+          "devanagari": "देवाभ्याम्",
+          "iast": "devābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "plural",
+          "devanagari": "देवेभ्यः",
+          "iast": "devebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "singular",
+          "devanagari": "देवस्य",
+          "iast": "devasya",
+          "notes": [
+            "sya"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "dual",
+          "devanagari": "देवयोः",
+          "iast": "devayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "plural",
+          "devanagari": "देवानाम्",
+          "iast": "devānām",
+          "notes": [
+            "anam",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "singular",
+          "devanagari": "देवे",
+          "iast": "deve",
+          "notes": [
+            "loc_e"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "dual",
+          "devanagari": "देवयोः",
+          "iast": "devayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "plural",
+          "devanagari": "देवेषु",
+          "iast": "deveṣu",
+          "notes": [
+            "esu"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "singular",
+          "devanagari": "देव",
+          "iast": "deva",
+          "notes": [
+            "bare_stem"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "dual",
+          "devanagari": "देवौ",
+          "iast": "devau",
+          "notes": [
+            "au"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "plural",
+          "devanagari": "देवाः",
+          "iast": "devāḥ",
+          "notes": [
+            "long_plural"
+          ]
+        }
+      ]
+    },
+    {
+      "iast": "phala",
+      "devanagari": "फल",
+      "gender": "n",
+      "meaning": "fruit",
+      "source": "Arsha Bodha रामः/फलम् handout",
+      "checked_against": [
+        "Arsha Bodha रामः/फलम् handout",
+        "Wiktionary Sanskrit declension table (en.wiktionary.org)",
+        "vidyut 0.4.0, Pāṇinian derivation of each cell (github.com/ambuda-org/vidyut)",
+        "Whitney, Sanskrit Grammar §§326–331 (model a-stems)",
+        "learnsanskrit.org, -a stems guide"
+      ],
+      "forms": [
+        {
+          "case": "nominative",
+          "number": "singular",
+          "devanagari": "फलम्",
+          "iast": "phalam",
+          "notes": [
+            "neuter_m"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "dual",
+          "devanagari": "फले",
+          "iast": "phale",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "plural",
+          "devanagari": "फलानि",
+          "iast": "phalāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "singular",
+          "devanagari": "फलम्",
+          "iast": "phalam",
+          "notes": [
+            "neuter_m"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "dual",
+          "devanagari": "फले",
+          "iast": "phale",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "plural",
+          "devanagari": "फलानि",
+          "iast": "phalāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "singular",
+          "devanagari": "फलेन",
+          "iast": "phalena",
+          "notes": [
+            "ina",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "dual",
+          "devanagari": "फलाभ्याम्",
+          "iast": "phalābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "plural",
+          "devanagari": "फलैः",
+          "iast": "phalaiḥ",
+          "notes": [
+            "ais"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "singular",
+          "devanagari": "फलाय",
+          "iast": "phalāya",
+          "notes": [
+            "aya"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "dual",
+          "devanagari": "फलाभ्याम्",
+          "iast": "phalābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "plural",
+          "devanagari": "फलेभ्यः",
+          "iast": "phalebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "singular",
+          "devanagari": "फलात्",
+          "iast": "phalāt",
+          "notes": [
+            "at"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "dual",
+          "devanagari": "फलाभ्याम्",
+          "iast": "phalābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "plural",
+          "devanagari": "फलेभ्यः",
+          "iast": "phalebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "singular",
+          "devanagari": "फलस्य",
+          "iast": "phalasya",
+          "notes": [
+            "sya"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "dual",
+          "devanagari": "फलयोः",
+          "iast": "phalayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "plural",
+          "devanagari": "फलानाम्",
+          "iast": "phalānām",
+          "notes": [
+            "anam",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "singular",
+          "devanagari": "फले",
+          "iast": "phale",
+          "notes": [
+            "loc_e"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "dual",
+          "devanagari": "फलयोः",
+          "iast": "phalayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "plural",
+          "devanagari": "फलेषु",
+          "iast": "phaleṣu",
+          "notes": [
+            "esu"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "singular",
+          "devanagari": "फल",
+          "iast": "phala",
+          "notes": [
+            "bare_stem"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "dual",
+          "devanagari": "फले",
+          "iast": "phale",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "plural",
+          "devanagari": "फलानि",
+          "iast": "phalāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        }
+      ]
+    },
+    {
+      "iast": "vana",
+      "devanagari": "वन",
+      "gender": "n",
+      "meaning": "forest",
+      "source": "video homework",
+      "checked_against": [
+        "Wiktionary Sanskrit declension table (en.wiktionary.org)",
+        "vidyut 0.4.0, Pāṇinian derivation of each cell (github.com/ambuda-org/vidyut)",
+        "Whitney, Sanskrit Grammar §§326–331 (model a-stems)",
+        "learnsanskrit.org, -a stems guide"
+      ],
+      "forms": [
+        {
+          "case": "nominative",
+          "number": "singular",
+          "devanagari": "वनम्",
+          "iast": "vanam",
+          "notes": [
+            "neuter_m"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "dual",
+          "devanagari": "वने",
+          "iast": "vane",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "nominative",
+          "number": "plural",
+          "devanagari": "वनानि",
+          "iast": "vanāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "singular",
+          "devanagari": "वनम्",
+          "iast": "vanam",
+          "notes": [
+            "neuter_m"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "dual",
+          "devanagari": "वने",
+          "iast": "vane",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "accusative",
+          "number": "plural",
+          "devanagari": "वनानि",
+          "iast": "vanāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "singular",
+          "devanagari": "वनेन",
+          "iast": "vanena",
+          "notes": [
+            "ina",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "dual",
+          "devanagari": "वनाभ्याम्",
+          "iast": "vanābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "instrumental",
+          "number": "plural",
+          "devanagari": "वनैः",
+          "iast": "vanaiḥ",
+          "notes": [
+            "ais"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "singular",
+          "devanagari": "वनाय",
+          "iast": "vanāya",
+          "notes": [
+            "aya"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "dual",
+          "devanagari": "वनाभ्याम्",
+          "iast": "vanābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "dative",
+          "number": "plural",
+          "devanagari": "वनेभ्यः",
+          "iast": "vanebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "singular",
+          "devanagari": "वनात्",
+          "iast": "vanāt",
+          "notes": [
+            "at"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "dual",
+          "devanagari": "वनाभ्याम्",
+          "iast": "vanābhyām",
+          "notes": [
+            "long_bhyam"
+          ]
+        },
+        {
+          "case": "ablative",
+          "number": "plural",
+          "devanagari": "वनेभ्यः",
+          "iast": "vanebhyaḥ",
+          "notes": [
+            "e_bhyah"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "singular",
+          "devanagari": "वनस्य",
+          "iast": "vanasya",
+          "notes": [
+            "sya"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "dual",
+          "devanagari": "वनयोः",
+          "iast": "vanayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "genitive",
+          "number": "plural",
+          "devanagari": "वनानाम्",
+          "iast": "vanānām",
+          "notes": [
+            "anam",
+            "dental_n"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "singular",
+          "devanagari": "वने",
+          "iast": "vane",
+          "notes": [
+            "loc_e"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "dual",
+          "devanagari": "वनयोः",
+          "iast": "vanayoḥ",
+          "notes": [
+            "yoh"
+          ]
+        },
+        {
+          "case": "locative",
+          "number": "plural",
+          "devanagari": "वनेषु",
+          "iast": "vaneṣu",
+          "notes": [
+            "esu"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "singular",
+          "devanagari": "वन",
+          "iast": "vana",
+          "notes": [
+            "bare_stem"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "dual",
+          "devanagari": "वने",
+          "iast": "vane",
+          "notes": [
+            "neuter_dual"
+          ]
+        },
+        {
+          "case": "vocative",
+          "number": "plural",
+          "devanagari": "वनानि",
+          "iast": "vanāni",
+          "notes": [
+            "neuter_plural"
+          ]
+        }
+      ]
+    }
   ]
 }

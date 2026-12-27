@@ -31,7 +31,7 @@ module Generators
 
     def build
       @data = Declensions.load
-      @data["nouns"].flat_map { |noun| noun["forms"].map { |form| { "noun" => noun, "form" => form } } }
+      @data[nouns_key].flat_map { |noun| noun["forms"].map { |form| { "noun" => noun, "form" => form } } }
     end
 
     def card(entry)
@@ -49,14 +49,20 @@ module Generators
       back = +"<center>#{'<big>' * 3}<b>#{form['devanagari']}</b>#{'</big>' * 3}<br>#{form['iast']}"
       back << "<br><small>#{Declensions::GENDERS.fetch(noun['gender'])} · #{noun['meaning']}</small>"
       back << "<br><br>#{Declensions.working(noun, form, ending)}"
-      back << "<br><small>#{@data['sandhi'][form['sandhi']]}</small>" if form["sandhi"]
+      notes(form).each { |text| back << "<br><small>#{text}</small>" }
       back << "<br><br>Same form: #{same.map { |f| Declensions.cell_name(f['case'], f['number']) }.join(', ')}" unless same.empty?
       back << "<br><br><small>#{noun['note']}</small>" if noun["note"]
       back << "</center>"
-      ["t_noun:#{noun['iast']}:#{kase}:#{number}", front, back, case_deck(kase)]
+      ["#{key_prefix}:#{noun['iast']}:#{kase}:#{number}", front, back, case_deck(kase)]
     end
 
     private
+
+    # What a sibling paradigm (ANouns) changes: which nouns, the card key
+    # prefix, and the notes under a form's working.
+    def nouns_key = "nouns"
+    def key_prefix = "t_noun"
+    def notes(form) = form["sandhi"] ? [@data["sandhi"].fetch(form["sandhi"])] : []
 
     # This case's subdeck: "…::3. त्-Ending Nouns::3. Instrumental".
     def case_deck(kase)

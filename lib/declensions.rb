@@ -6,8 +6,8 @@ require_relative "case_functions"
 
 # Loads data/declensions.json, the committed source of truth for the declension
 # decks, and holds the shared lookups and rendering helpers. Pure reader: the
-# data is validated (every form re-derived from stem + ending) in
-# test/declensions_data_test.rb.
+# data is validated in test/declensions_data_test.rb
+# (त्-stems, re-derived from stem + ending) and test/a_stem_data_test.rb.
 #
 # The file follows the Arsha Bodha "Basic Terminations" handout (class 15):
 #   endings         the masculine/feminine table, 8 cases x 3 numbers
@@ -15,6 +15,9 @@ require_relative "case_functions"
 #                   every other neuter cell is "as above"
 #   sandhi          the text for each change a stem + ending can undergo
 #   nouns           the class's त्-ending nouns, each with all 24 forms
+#   a_stem_nouns    the अ-ending nouns, each with all 24 forms, curated cell by
+#                   cell (stem + basic ending does not derive them)
+#   a_stem_notes    the text for each note an a-stem form is tagged with
 # Case names come from data/case_functions.json, so they read the same on
 # every deck.
 module Declensions

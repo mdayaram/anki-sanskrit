@@ -29,7 +29,7 @@ alphabetical sort show the subdecks in the order they're meant to be learned:
 🕉️ Vedanta Glossary
 🕉️ Sanskrit Sandhi Joining    1. Vowel · 2. Visarga · 3. External Consonant · 4. Internal Consonant
 🕉️ Sanskrit Sandhi Splitting  1. Vowel · 2. Visarga · 3. External Consonant · 4. Internal Consonant
-🕉️ Sanskrit Declensions       1. Cases · 2. Case Analysis · 3. त्-Ending Nouns (1. Nominative … 8. Vocative)
+🕉️ Sanskrit Declensions       1. Cases · 2. Case Analysis · 3. त्-Ending Nouns · 4. अ-Ending Nouns (each 1. Nominative … 8. Vocative)
 🕉️ Sanskrit Mantras
 🕉️ Bhagavad Gita
 ```
@@ -140,7 +140,13 @@ declined through every one of them.
   split into **one subdeck per case** (1. Nominative … 8. Vocative, numbered like
   the Sanskrit cases), so each case can be drilled on its own before mixing them.
 
-Each later model-noun handout (रामः/फलम्, शाला/दासी, …) is meant to join as the next
+- **4. अ-Ending Nouns** (96 cards) — राम (Rāma) and फल "fruit" from the class's
+  रामः/फलम् handout, plus the homework nouns देव "god" and वन "forest". Same cards
+  and case subdecks as the त्-ending nouns: *राम, instrumental singular* → रामेण.
+  A note says where the form departs from the basic endings, and where न् does or
+  doesn't turn into ण्.
+
+Each later model-noun handout (शाला/दासी, …) is meant to join as the next
 numbered paradigm, with the same eight case subdecks. No audio.
 
 ### 6. 🕉️ Sanskrit Mantras — whole mantras with a recitation
@@ -188,6 +194,7 @@ the repository root. Flags pick which files to generate, and they combine:
 | `--case-names` | The eight cases, with endings and uses | Declensions › 1. Cases |
 | `--case-analysis` | Rāmāyaṇa sentences: every word's case and why | Declensions › 2. Case Analysis |
 | `--t-nouns` | Five त्-ending nouns, every form | Declensions › 3. त्-Ending Nouns › 1. Nominative … 8. Vocative |
+| `--a-nouns` | Four अ-ending nouns, every form | Declensions › 4. अ-Ending Nouns › 1. Nominative … 8. Vocative |
 | `--mantras` | Mantras (with audio) | Mantras |
 | `--gita-verses` | Bhagavad Gītā verses (with audio) | Bhagavad Gita |
 
@@ -300,6 +307,15 @@ thanks to everyone below — please visit and support the original sources.
 - **["Basic Terminations" handout](https://arshabodha.org/wp-content/uploads/abc/teachings/SanskritMaterial/Declensions/BasicTerminations.pdf)**
   from the same Arsha Bodha class — the table of endings, and (from the class
   recording) the five nouns declined with it and the sandhi points made along the way.
+- **[रामः/फलम् declension handout](https://arshabodha.org/wp-content/uploads/abc/teachings/SanskritMaterial/Declensions/1_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%83_%E0%A4%AB%E0%A4%B2%E0%A4%AE%E0%A5%8D.pdf)**
+  from the Arsha Bodha Center — the राम and फल paradigms. Every अ-ending form,
+  including the homework nouns देव and वन, was cross-checked against
+  **[Wiktionary](https://en.wiktionary.org/)**'s Sanskrit declension tables and the
+  **[vidyut](https://github.com/ambuda-org/vidyut)** Pāṇinian word generator, with
+  **[Whitney](https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V)**
+  §§326–331 and
+  **[learnsanskrit.org](https://www.learnsanskrit.org/guide/nominals/a-stems/)**
+  for the pattern.
 
 ### The mantras
 
