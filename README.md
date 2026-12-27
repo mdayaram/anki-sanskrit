@@ -344,10 +344,14 @@ thanks to everyone below — please visit and support the original sources.
 
 - **[Anki](https://apps.ankiweb.net/)** — the wonderful open-source
   spaced-repetition software these decks are made for.
+- **[Vidyut](https://github.com/ambuda-org/vidyut)** — the Paninian grammar
+  engine that independently checks the noun declension forms.
 
 ## Under the hood
 
 Curious how the cards are generated, or want to re-fetch the source data yourself?
 See **[`CLAUDE.md`](CLAUDE.md)** for a full tour of the pipeline (including the
 Bhagavad Gītā recitation audio, which is downloaded separately), and the `test/`
-directory for the unit tests.
+directory for the unit tests. CI also checks every noun paradigm in
+`data/declensions.json` with Vidyut; run `python -m pip install -r
+requirements-test.txt` followed by `python test/vidyut_declensions_check.py`.
