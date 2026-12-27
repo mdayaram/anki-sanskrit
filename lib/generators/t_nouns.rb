@@ -11,9 +11,9 @@ module Generators
   # plural's inserted न्. मरुत् and जगत् were declined in class; इन्द्रजित्, विद्युत्
   # and बृहत् (declined as a neuter) were the homework.
   #
-  #   Front: the stem, its gender and meaning, and the cell
-  #   Back:  the form, stem + ending → form, the sandhi note when the join
-  #          changed something, and the other cells with the same form
+  #   Front: the stem and the cell
+  #   Back:  the form, its gender and meaning, stem + ending → form, the sandhi
+  #          note when the join changed something, and other cells with the same form
   #
   # Every cell gets a card, vocative included. The cards are split into one
   # subdeck per case (त्-Ending Nouns::3. Instrumental, numbered by the case's
@@ -43,11 +43,11 @@ module Generators
       ending = Declensions.ending(@data, kase, number, noun["gender"])
 
       front = "<center>#{'<big>' * 3}#{noun['devanagari']}#{'</big>' * 3}" \
-              "<br><small>#{Declensions::GENDERS.fetch(noun['gender'])} · #{noun['meaning']}</small>" \
               "<br><br><big>#{Declensions.cell_label(kase, number)}</big></center>"
 
       same = noun["forms"].reject { |f| f.equal?(form) }.select { |f| f["devanagari"] == form["devanagari"] }
       back = +"<center>#{'<big>' * 3}<b>#{form['devanagari']}</b>#{'</big>' * 3}<br>#{form['iast']}"
+      back << "<br><small>#{Declensions::GENDERS.fetch(noun['gender'])} · #{noun['meaning']}</small>"
       back << "<br><br>#{Declensions.working(noun, form, ending)}"
       back << "<br><small>#{@data['sandhi'][form['sandhi']]}</small>" if form["sandhi"]
       back << "<br><br>Same form: #{same.map { |f| Declensions.cell_name(f['case'], f['number']) }.join(', ')}" unless same.empty?
