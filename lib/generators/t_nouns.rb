@@ -23,8 +23,8 @@ module Generators
   # data/declensions.json. No audio, no JSON intermediate.
   class TNouns < Base
     KEY         = "t-nouns"
-    DESCRIPTION = "Five त्-ending nouns in every case and number, one subdeck per case (stem + case -> form)"
-    OUTPUT_TXT  = "sanskrit_declensions_3_t_nouns_anki.txt"
+    DESCRIPTION = "Sanskrit Declensions — five त्-ending nouns in every case and number, one subdeck per case (stem + case -> form)"
+    OUTPUT_TXT  = "sanskrit_declensions_1_t_nouns_anki.txt"
 
     def self.requires_letters? = false
     def deck = Anki::T_NOUNS_DECK
@@ -64,7 +64,7 @@ module Generators
     def key_prefix = "t_noun"
     def notes(form) = form["sandhi"] ? [@data["sandhi"].fetch(form["sandhi"])] : []
 
-    # This case's subdeck: "…::3. त्-Ending Nouns::3. Instrumental".
+    # This case's subdeck: "…::1. त्-Ending Nouns::3. Instrumental".
     def case_deck(kase)
       c = Declensions.case_names.fetch(kase)
       Anki.case_subdeck(deck, c["number"], c["english"])

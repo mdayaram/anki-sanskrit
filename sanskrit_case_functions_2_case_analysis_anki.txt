@@ -1,6 +1,6 @@
 #separator:Tab
 #html:true
-#deck:🕉️ Sanskrit Declensions::2. Case Analysis
+#deck:🕉️ Sanskrit Case Functions::2. Case Analysis
 #notetype:Basic
 #columns:Key	Front	Back
 #guid column:1

@@ -14,8 +14,8 @@ class CaseAnalysisTest < Minitest::Test
   def cards     = @cards ||= sentences.map { |s| [s, *gen.card(s)] }
 
   def test_deck_key_and_file
-    assert_equal "#{Anki::DECLENSIONS_PARENT}::2. Case Analysis", gen.deck
-    assert_equal "sanskrit_declensions_2_case_analysis_anki.txt", Generators::CaseAnalysis::OUTPUT_TXT
+    assert_equal "#{Anki::CASE_FUNCTIONS_PARENT}::2. Case Analysis", gen.deck
+    assert_equal "sanskrit_case_functions_2_case_analysis_anki.txt", Generators::CaseAnalysis::OUTPUT_TXT
     refute Generators::CaseAnalysis.requires_letters?
     cards.each { |s, key, _, _| assert_equal "case_analysis:#{s['id']}", key }
   end

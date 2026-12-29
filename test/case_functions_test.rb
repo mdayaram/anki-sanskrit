@@ -12,8 +12,8 @@ class CaseFunctionsTest < Minitest::Test
   def gen = @gen ||= Generators::CaseNames.new([], {})
   def cards = @cards ||= gen.build.map { |e| [e, gen.card(e)] }
 
-  def test_first_subdeck_of_the_declensions
-    assert_equal "#{Anki::DECLENSIONS_PARENT}::1. Cases", gen.deck
+  def test_first_subdeck_of_case_functions
+    assert_equal "#{Anki::CASE_FUNCTIONS_PARENT}::1. Cases", gen.deck
     refute Generators::CaseNames.requires_letters?
   end
 
