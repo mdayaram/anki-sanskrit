@@ -29,7 +29,8 @@ alphabetical sort show the subdecks in the order they're meant to be learned:
 🕉️ Vedanta Glossary
 🕉️ Sanskrit Sandhi Joining    1. Vowel · 2. Visarga · 3. External Consonant · 4. Internal Consonant
 🕉️ Sanskrit Sandhi Splitting  1. Vowel · 2. Visarga · 3. External Consonant · 4. Internal Consonant
-🕉️ Sanskrit Declensions       1. Cases · 2. Case Analysis · 3. त्-Ending Nouns · 4. अ-Ending Nouns (each 1. Nominative … 8. Vocative)
+🕉️ Sanskrit Case Functions    1. Cases · 2. Case Analysis
+🕉️ Sanskrit Declensions       1. त्-Ending Nouns · 2. अ-Ending Nouns (each 1. Nominative … 8. Vocative)
 🕉️ Sanskrit Mantras
 🕉️ Bhagavad Gita
 ```
@@ -110,11 +111,12 @@ dictionary form, the card shows where it came from (वाक् ← वाच�
 are deliberate contrasts where the rule does *not* fire; those aren't carded in the
 splitting direction, since splitting them teaches nothing.
 
-### 5. 🕉️ Sanskrit Declensions — the cases and their endings, put to use
+### 5. 🕉️ Sanskrit Case Functions — learn the cases and use them in context
 
-Declension (*vibhakti*) from the Arsha Bodha Beginning Sanskrit Grammar class: the
-eight cases once, then recognising them in real sentences, then whole nouns
-declined through every one of them.
+The Arsha Bodha Beginning Sanskrit Grammar class's eight cases have their own
+family, separate from the noun-paradigm decks. The first deck teaches the case
+names, uses and basic endings; the second practises recognizing cases in real
+sentences.
 
 - **1. Cases** (8 cards) — Nominative → प्रथमा and so on (English to Sanskrit only,
   since the class works with the English names). The back gives the case's core
@@ -132,7 +134,13 @@ declined through every one of them.
   the case-functions handout comes up. Uses the handout doesn't list (the
   accusative of time, "best *of* women") are marked "beyond the handout", with a
   grammar reference.
-- **3. त्-Ending Nouns** (120 cards) — five nouns in every case and number: मरुत्
+
+### 6. 🕉️ Sanskrit Declensions — practise complete noun paradigms
+
+Each noun paradigm is its own numbered subdeck, with eight nested case subdecks
+so you can practise one case at a time.
+
+- **1. त्-Ending Nouns** (120 cards) — five nouns in every case and number: मरुत्
   "wind" and जगत् "world", declined in class, and the homework nouns इन्द्रजित्,
   विद्युत् "lightning" and बृहत् "big" (declined as a neuter). *मरुत्, instrumental
   plural* → मरुद्भिः. The back shows the working (मरुत् + भिः → मरुद्भिः), explains
@@ -140,7 +148,7 @@ declined through every one of them.
   split into **one subdeck per case** (1. Nominative … 8. Vocative, numbered like
   the Sanskrit cases), so each case can be drilled on its own before mixing them.
 
-- **4. अ-Ending Nouns** (96 cards) — राम (Rāma) and फल "fruit" from the class's
+- **2. अ-Ending Nouns** (96 cards) — राम (Rāma) and फल "fruit" from the class's
   रामः/फलम् handout, plus the homework nouns देव "god" and वन "forest". Same cards
   and case subdecks as the त्-ending nouns: *राम, instrumental singular* → रामेण.
   A note says where the form departs from the basic endings, and where न् does or
@@ -149,13 +157,13 @@ declined through every one of them.
 Each later model-noun handout (शाला/दासी, …) is meant to join as the next
 numbered paradigm, with the same eight case subdecks. No audio.
 
-### 6. 🕉️ Sanskrit Mantras — whole mantras with a recitation
+### 7. 🕉️ Sanskrit Mantras — whole mantras with a recitation
 
 Two cards: the Gāyatrī mantra and Ādi Śaṅkara's Prātaḥ Smaraṇa Stotram. Front: the
 mantra in Devanāgarī, and nothing else. Back: an English translation and a
 **recitation audio clip**.
 
-### 7. 🕉️ Bhagavad Gita — read whole verses
+### 8. 🕉️ Bhagavad Gita — read whole verses
 
 With the script and a base vocabulary in hand, move on to real text: 640 cards of
 whole-verse reading practice. Front: the Devanāgarī verse(s). Back: transliteration,
@@ -167,8 +175,9 @@ You'll need [Anki](https://apps.ankiweb.net/) and Ruby (any reasonably recent
 version — the generator uses only Ruby's standard library, no gems to install).
 
 The import files are already committed, each named after the deck it fills, so the
-listing reads in deck order (`sanskrit_declensions_1_cases_anki.txt`,
-`sanskrit_declensions_2_case_analysis_anki.txt`, …). You can skip
+listing reads in deck order (`sanskrit_case_functions_1_cases_anki.txt`,
+`sanskrit_case_functions_2_case_analysis_anki.txt`,
+`sanskrit_declensions_1_t_nouns_anki.txt`, …). You can skip
 straight to [importing](#importing-into-anki). To rebuild them, run `main.rb` from
 the repository root. Flags pick which files to generate, and they combine:
 
@@ -191,14 +200,19 @@ the repository root. Flags pick which files to generate, and they combine:
 | `--visarga-sandhi` / `--visarga-sandhi-split` | Visarga sandhi | Sandhi Joining / Splitting › 2. Visarga |
 | `--external-consonant-sandhi` / `--external-consonant-sandhi-split` | External consonant sandhi | Sandhi Joining / Splitting › 3. External Consonant |
 | `--internal-consonant-sandhi` / `--internal-consonant-sandhi-split` | Internal consonant sandhi (ṣatva/ṇatva) | Sandhi Joining / Splitting › 4. Internal Consonant |
-| `--case-names` | The eight cases, with endings and uses | Declensions › 1. Cases |
-| `--case-analysis` | Rāmāyaṇa sentences: every word's case and why | Declensions › 2. Case Analysis |
-| `--t-nouns` | Five त्-ending nouns, every form | Declensions › 3. त्-Ending Nouns › 1. Nominative … 8. Vocative |
-| `--a-nouns` | Four अ-ending nouns, every form | Declensions › 4. अ-Ending Nouns › 1. Nominative … 8. Vocative |
+| `--case-names` | The eight cases, with endings and uses | Case Functions › 1. Cases |
+| `--case-analysis` | Rāmāyaṇa sentences: every word's case and why | Case Functions › 2. Case Analysis |
+| `--t-nouns` | Five त्-ending nouns, every form | Declensions › 1. त्-Ending Nouns › 1. Nominative … 8. Vocative |
+| `--a-nouns` | Four अ-ending nouns, every form | Declensions › 2. अ-Ending Nouns › 1. Nominative … 8. Vocative |
 | `--mantras` | Mantras (with audio) | Mantras |
 | `--gita-verses` | Bhagavad Gītā verses (with audio) | Bhagavad Gita |
 
 All the data these flags read is already in the repo, so they all work right away.
+
+**Keeping review history after a deck rename:** Anki does not move existing cards
+when an import uses a new deck name. If you have already imported these decks and
+want to retain their review history, rename the existing decks in Anki to the new
+family and numbered names before importing the regenerated files.
 
 ### A note on audio
 

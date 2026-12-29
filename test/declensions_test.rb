@@ -10,8 +10,8 @@ class DeclensionsTest < Minitest::Test
   def gen = @gen ||= Generators::TNouns.new([], {})
   def cards = @cards ||= gen.build.map { |e| [e, gen.card(e)] }
 
-  def test_paradigm_is_a_declensions_subdeck
-    assert_equal "#{Anki::DECLENSIONS_PARENT}::3. त्-Ending Nouns", gen.deck
+  def test_paradigm_is_the_first_declensions_subdeck
+    assert_equal "#{Anki::DECLENSIONS_PARENT}::1. त्-Ending Nouns", gen.deck
     refute Generators::TNouns.requires_letters?
   end
 
@@ -82,8 +82,8 @@ class ANounDeclensionsTest < Minitest::Test
   def cards = @cards ||= gen.build.map { |e| [e, gen.card(e)] }
   def by_key = @by_key ||= cards.to_h { |_e, (k, f, b)| [k, [f, b]] }
 
-  def test_paradigm_is_the_fourth_declensions_subdeck
-    assert_equal "#{Anki::DECLENSIONS_PARENT}::4. अ-Ending Nouns", gen.deck
+  def test_paradigm_is_the_second_declensions_subdeck
+    assert_equal "#{Anki::DECLENSIONS_PARENT}::2. अ-Ending Nouns", gen.deck
     refute Generators::ANouns.requires_letters?
   end
 

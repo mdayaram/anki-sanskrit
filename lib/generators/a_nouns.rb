@@ -10,8 +10,8 @@ module Generators
   # (data/declensions.json: a_stem_nouns, a_stem_notes).
   class ANouns < TNouns
     KEY         = "a-nouns"
-    DESCRIPTION = "Four अ-ending nouns in every case and number, one subdeck per case (stem + case -> form)"
-    OUTPUT_TXT  = "sanskrit_declensions_4_a_nouns_anki.txt"
+    DESCRIPTION = "Sanskrit Declensions — four अ-ending nouns in every case and number, one subdeck per case (stem + case -> form)"
+    OUTPUT_TXT  = "sanskrit_declensions_2_a_nouns_anki.txt"
 
     def deck = Anki::A_NOUNS_DECK
 

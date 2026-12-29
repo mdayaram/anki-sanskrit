@@ -43,10 +43,21 @@ class AnkiTest < Minitest::Test
     assert_equal joining.sort, joining, "joining subdecks sort in learning order"
   end
 
-  # The cases come first, then each noun paradigm.
-  def test_declension_subdecks_sort_in_learning_order
-    decks = [Anki::CASE_NAMES_DECK, Anki::CASE_ANALYSIS_DECK, Anki::T_NOUNS_DECK, Anki::A_NOUNS_DECK]
+  def test_case_function_decks_nest_and_sort_in_learning_order
+    decks = [Anki::CASE_NAMES_DECK, Anki::CASE_ANALYSIS_DECK]
+    assert_equal "🕉️ Sanskrit Case Functions", Anki::CASE_FUNCTIONS_PARENT
+    decks.each { |d| assert d.start_with?("#{Anki::CASE_FUNCTIONS_PARENT}::"), d }
+    assert_equal ["🕉️ Sanskrit Case Functions::1. Cases",
+                  "🕉️ Sanskrit Case Functions::2. Case Analysis"], decks
+    assert_equal decks.sort, decks
+  end
+
+  def test_noun_paradigms_nest_and_sort_in_learning_order
+    decks = [Anki::T_NOUNS_DECK, Anki::A_NOUNS_DECK]
+    assert_equal "🕉️ Sanskrit Declensions", Anki::DECLENSIONS_PARENT
     decks.each { |d| assert d.start_with?("#{Anki::DECLENSIONS_PARENT}::"), d }
+    assert_equal ["🕉️ Sanskrit Declensions::1. त्-Ending Nouns",
+                  "🕉️ Sanskrit Declensions::2. अ-Ending Nouns"], decks
     assert_equal decks.sort, decks
   end
 

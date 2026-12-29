@@ -4,8 +4,8 @@ require_relative "base"
 require_relative "../case_analysis"
 
 module Generators
-  # Rāmāyaṇa sentences taken apart case by case: the second declensions subdeck,
-  # practised before the noun paradigms. A pure reader over data/case_analysis.json.
+  # Rāmāyaṇa sentences taken apart case by case: the second Sanskrit Case
+  # Functions subdeck. A pure reader over data/case_analysis.json.
   #
   #   Front: the English sentence, nothing marked (spotting the declined words is
   #          part of the exercise)
@@ -20,8 +20,8 @@ module Generators
   # is marked "(beyond the handout)". No audio, no JSON intermediate.
   class CaseAnalysis < Base
     KEY         = "case-analysis"
-    DESCRIPTION = "Rāmāyaṇa sentences: every declined word's case and why (English -> analysis)"
-    OUTPUT_TXT  = "sanskrit_declensions_2_case_analysis_anki.txt"
+    DESCRIPTION = "Sanskrit Case Functions — Rāmāyaṇa case analysis: every declined word's case and why"
+    OUTPUT_TXT  = "sanskrit_case_functions_2_case_analysis_anki.txt"
 
     def self.requires_letters? = false
     def deck = Anki::CASE_ANALYSIS_DECK

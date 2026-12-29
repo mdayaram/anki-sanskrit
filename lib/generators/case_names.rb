@@ -5,9 +5,9 @@ require_relative "../case_functions"
 require_relative "../declensions"
 
 module Generators
-  # The eight Sanskrit cases, asked English -> Sanskrit: the first subdeck of the
-  # declensions, a pure reader over data/case_functions.json (names and uses) and
-  # data/declensions.json (endings).
+  # The eight Sanskrit cases, asked English -> Sanskrit: the first subdeck of
+  # Sanskrit Case Functions, a pure reader over data/case_functions.json (names
+  # and uses) and data/declensions.json (endings).
   #
   #   Front: Accusative
   #   Back:  द्वितीया dvitīyā “second”, its core sense and cue, the case's basic
@@ -20,8 +20,8 @@ module Generators
   # No audio, no JSON intermediate.
   class CaseNames < Base
     KEY         = "case-names"
-    DESCRIPTION = "Sanskrit cases (Nominative … Vocative -> प्रथमा … संबोधनम्, with endings and every use)"
-    OUTPUT_TXT  = "sanskrit_declensions_1_cases_anki.txt"
+    DESCRIPTION = "Sanskrit Case Functions — case names (Nominative … Vocative -> प्रथमा … संबोधनम्, with endings and every use)"
+    OUTPUT_TXT  = "sanskrit_case_functions_1_cases_anki.txt"
 
     def self.requires_letters? = false
     def deck = Anki::CASE_NAMES_DECK
